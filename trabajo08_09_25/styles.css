@@ -1,0 +1,115 @@
+:root{
+    --brand: #ff7f1a;      
+    --brand-light: #ffae66; 
+    --bg: #f4f6fa;
+    --text: #111827; 
+    --muted: #374151; 
+}
+
+* {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+html, body { height: 100%; }
+body{ background: var(--bg); color: var(--text); }
+
+.navbar{ box-shadow: 0 6px 24px rgba(255,127,26,.12); }
+
+.bg-primary,
+.btn-primary,
+.badge.bg-primary,
+.navbar.bg-primary,
+.alert-info,
+.table-primary,
+.list-group-item-primary {
+    background-color: var(--brand) !important;
+    border-color: var(--brand) !important;
+    color: #fff !important;
+}
+
+.btn-outline-primary {
+    color: var(--brand) !important;
+    border-color: var(--brand) !important;
+}
+.btn-outline-primary:hover,
+.btn-outline-primary:active {
+    background-color: var(--brand) !important;
+    color: #fff !important;
+    border-color: var(--brand) !important;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link {
+    background-color: var(--brand) !important;
+    color: #fff !important;
+}
+
+.form-control:focus, .form-select:focus {
+    background:#fff;
+    border-color: var(--brand-light) !important;
+    box-shadow: 0 0 0 .25rem rgba(255,127,26,.25) !important;
+}
+
+.brand-badge{
+    display:inline-flex;align-items:center;gap:.5rem;
+    padding:.35rem .75rem;border-radius:999px;background:#fff;color:var(--brand);
+    box-shadow:0 6px 18px rgba(255,127,26,.15); 
+    font-weight:700
+}
+
+.tabbar{ position:sticky;top:0;z-index:1020;background:var(--bg); }
+.scroll-pills{ overflow:auto; white-space:nowrap; }
+.scroll-pills .nav-link{ border-radius:999px; margin:.25rem; color: var(--muted); }
+.scroll-pills .nav-link.active{ color:#fff; }
+
+.app-card{ border:0; border-radius:1.25rem; overflow:hidden; box-shadow: 0 8px 28px rgba(0,0,0,.08); transition: transform .25s ease, box-shadow .25s ease; background: #fff; color: var(--text); }
+.app-card:hover{ transform: translateY(-2px); box-shadow:0 12px 36px rgba(0,0,0,.12); }
+.app-card .card-header{ background: linear-gradient(135deg, var(--brand), #ffb366); color:#fff; border:0; padding:1rem 1.25rem; }
+.card-footer{ background:#f8f9fb; color: var(--muted); }
+
+.rounded-pill-input{ border-radius:999px; }
+.form-label{ color: var(--text) !important; font-weight: 600; }
+.form-control, .form-select{ color: var(--text) !important; background:#f3f6fb; border:1.5px solid #cbd5e1; }
+.form-control:focus, .form-select:focus{ background:#fff; border-color:var(--brand-light); box-shadow:0 0 0 .25rem rgba(255,127,26,.25); }
+.form-control::placeholder{ color:#6b7280; opacity:1; } /* más oscuro */
+
+.btn{ font-weight: 600; }
+.btn-primary{ color:#fff; background: var(--brand); border-color: var(--brand); }
+.btn-primary:hover{ background:var(--brand-light); border-color:var(--brand); }
+.btn-info{ background:var(--brand-light); border-color:var(--brand); color:#fff; }
+.btn-info:hover{ background:var(--brand); border-color:var(--brand); }
+.btn-outline-primary{ color:var(--brand); border-color:var(--brand); }
+.btn-outline-primary:hover{ color:#fff; background:var(--brand); }
+
+.list-group-item{ background-color:#f3f6fb; border:1.5px solid #cbd5e1; color: var(--text) !important; }
+.badge{ font-weight:700; color:#fff !important; }
+
+.table{ color: var(--text) !important; }
+.table thead th{ color: var(--text) !important; font-weight:700; background:#eef2f7; border-bottom:2px solid #cbd5e1; }
+.table td{ color: var(--text) !important; }
+.table-striped>tbody>tr:nth-of-type(odd){ --bs-table-accent-bg:#f9fbff; color: var(--text); }
+
+.muted{ color:#4b5563 !important; font-size:.95rem }
+.section-grid{ row-gap:1.25rem }
+.kbd{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; background:#eef2ff; padding:0 .4rem; border-radius:.35rem; color:#1f2937}
+strong{ color: var(--text); }
+
+
+.navbar .navbar-brand,
+.navbar .bi {
+    color: #fff !important;
+}
+
+.btn-outline-light {
+    color: var(--brand) !important;
+    border-color: #fff !important;
+    background: #fff !important;
+}
+.btn-outline-light:hover,
+.btn-outline-light:active {
+    background: var(--brand) !important;
+    color: #fff !important;
+    border-color: var(--brand) !important;
+}
+
+:root,[data-bs-theme=light]{ --bs-body-bg: var(--bg); }
